@@ -1,0 +1,22 @@
+<view class="container">
+  <!-- 并排顶部按钮 -->
+  <view class="top-buttons">
+    <button class="half-button" bindtap="newSession">新建会话</button>
+    <button class="half-button" bindtap="viewHistory">历史记录</button>
+  </view>
+
+  <!-- 聊天显示区 -->
+  <scroll-view scroll-y class="chat-box">
+    <block wx:for="{{messages}}" wx:key="index">
+      <view class="message {{item.role}}">
+        {{item.role === 'user' ? '🧑‍' : '🤖'}} {{item.content}}
+      </view>
+    </block>
+  </scroll-view>
+
+  <!-- 输入区域 -->
+  <view class="input-area">
+    <input class="input" placeholder="请输入你的问题..." bindinput="onInput" value="{{inputText}}" />
+    <button class="send-button" bindtap="sendMessage">发送</button>
+  </view>
+</view>

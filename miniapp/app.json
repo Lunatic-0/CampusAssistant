@@ -1,0 +1,9 @@
+{
+  "pages": [
+    "pages/chat/chat"
+  ],
+  "window": {
+    "navigationBarTitleText": "智能助手"
+  }
+}
+
